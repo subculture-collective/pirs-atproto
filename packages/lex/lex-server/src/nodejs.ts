@@ -86,9 +86,18 @@ export function upgradeWebSocket(request: Request): {
     writable: false,
   })
 
+  // @NOTE ws applies its server defaults only to the sockets its
+  // WebSocketServer creates. This one is created here, so they are passed
+  // explicitly. Without closeTimeout (ws >= 8.19), close() destroys the socket
+  // immediately instead of waiting for the closing handshake, dropping any
+  // frame still being compressed. Without maxPendingAutoPongs (ws >= 8.23),
+  // automatic pongs are not capped and a peer that floods pings without
+  // reading can exhaust memory.
   // @ts-expect-error
   const socket: WebSocket = new WebSocketPonyfill(null, undefined, {
     autoPong: true,
+    closeTimeout: 30_000,
+    maxPendingAutoPongs: 60,
   })
 
   // Attach the WebSocket to the response for later retrieval

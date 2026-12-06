@@ -2091,6 +2091,38 @@ describe('Subscription', () => {
     )
   })
 
+  it('terminates a client that floods pings without reading the pongs', async () => {
+    const router = new LexRouter({ upgradeWebSocket }).add(
+      io.example.subscribe,
+      async function* ({ signal }) {
+        await scheduler.wait(60_000, { signal })
+        yield { message: 'late', count: 1 }
+      },
+    )
+
+    await using server = await serve(router)
+    const { port } = server.address() as AddressInfo
+
+    const { resolve, reject, promise } = timeoutDeferred<{ code: number }>(5000)
+
+    const ws = new WebSocket(
+      `ws://localhost:${port}/xrpc/io.example.subscribe?message=ping`,
+    )
+    const data = Buffer.alloc(125)
+    ws.on('open', () => {
+      // Stop reading, so the server's automatic pongs pile up
+      ws.pause()
+      const ping = () => ws.ping(data, (err) => err || ping())
+      ping()
+    })
+    ws.addEventListener('error', reject)
+    ws.addEventListener('close', resolve)
+
+    const { code } = await promise
+
+    expect(code).toBe(1006)
+  })
+
   it('closes with 1003 when client sends a message to the subscription', async () => {
     const router = new LexRouter({ upgradeWebSocket }).add(
       io.example.subscribe,
