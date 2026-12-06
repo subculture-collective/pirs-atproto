@@ -379,8 +379,8 @@ importers:
         specifier: ^1.234.0
         version: 1.234.0
       zod:
-        specifier: ^3.23.8
-        version: 3.24.2
+        specifier: ^4.6.6
+        version: 4.6.6
     devDependencies:
       '@atproto/lex-cli':
         specifier: workspace:^
@@ -720,8 +720,8 @@ importers:
         specifier: workspace:^
         version: link:../syntax
       zod:
-        specifier: ^3.23.8
-        version: 3.24.2
+        specifier: ^4.6.6
+        version: 4.6.6
     devDependencies:
       jest:
         specifier: ^30.5.2
@@ -819,8 +819,8 @@ importers:
   packages/did:
     dependencies:
       zod:
-        specifier: ^3.23.8
-        version: 3.24.2
+        specifier: ^4.6.6
+        version: 4.6.6
     devDependencies:
       '@swc/jest':
         specifier: ^0.2.39
@@ -887,8 +887,8 @@ importers:
         specifier: workspace:^
         version: link:../../did
       zod:
-        specifier: ^3.23.8
-        version: 3.24.2
+        specifier: ^4.6.6
+        version: 4.6.6
 
   packages/internal/fetch:
     dependencies:
@@ -937,8 +937,8 @@ importers:
         specifier: workspace:^
         version: link:../../did
       zod:
-        specifier: ^3.23.8
-        version: 3.24.2
+        specifier: ^4.6.6
+        version: 4.6.6
     devDependencies:
       vitest:
         specifier: ^4.1.12
@@ -1080,8 +1080,8 @@ importers:
         specifier: ^0.4.0
         version: 0.4.0
       zod:
-        specifier: ^3.23.8
-        version: 3.24.2
+        specifier: ^4.6.6
+        version: 4.6.6
 
   packages/lex/lex:
     dependencies:
@@ -1404,8 +1404,8 @@ importers:
         specifier: ^13.0.0
         version: 13.4.2
       zod:
-        specifier: ^3.23.8
-        version: 3.24.2
+        specifier: ^4.6.6
+        version: 4.6.6
     devDependencies:
       jest:
         specifier: ^30.5.2
@@ -1445,8 +1445,8 @@ importers:
         specifier: ^13.0.0
         version: 13.4.2
       zod:
-        specifier: ^3.23.8
-        version: 3.24.2
+        specifier: ^4.6.6
+        version: 4.6.6
 
   packages/oauth/jwk-jose:
     dependencies:
@@ -1466,8 +1466,8 @@ importers:
         specifier: workspace:^
         version: link:../jwk-jose
       zod:
-        specifier: ^3.23.8
-        version: 3.24.2
+        specifier: ^4.6.6
+        version: 4.6.6
 
   packages/oauth/oauth-client:
     dependencies:
@@ -1508,8 +1508,8 @@ importers:
         specifier: ^13.0.0
         version: 13.4.2
       zod:
-        specifier: ^3.23.8
-        version: 3.24.2
+        specifier: ^4.6.6
+        version: 4.6.6
     devDependencies:
       vitest:
         specifier: ^4.1.12
@@ -1729,8 +1729,8 @@ importers:
         specifier: ^5.2.0
         version: 5.3.0
       zod:
-        specifier: ^3.23.8
-        version: 3.24.2
+        specifier: ^4.6.6
+        version: 4.6.6
     devDependencies:
       '@atproto-labs/rolldown-plugin-bundle-manifest':
         specifier: workspace:^
@@ -1897,8 +1897,8 @@ importers:
         specifier: workspace:^
         version: link:../jwk
       zod:
-        specifier: ^3.23.8
-        version: 3.24.2
+        specifier: ^4.6.6
+        version: 4.6.6
 
   packages/ozone:
     dependencies:
@@ -2171,8 +2171,8 @@ importers:
         specifier: ^8.12.2
         version: 8.14.1
       zod:
-        specifier: ^3.23.8
-        version: 3.24.2
+        specifier: ^4.6.6
+        version: 4.6.6
     devDependencies:
       '@atproto/api':
         specifier: workspace:^
@@ -2241,8 +2241,8 @@ importers:
         specifier: ^6.0.0
         version: 6.0.0
       zod:
-        specifier: ^3.23.8
-        version: 3.24.2
+        specifier: ^4.6.6
+        version: 4.6.6
     devDependencies:
       jest:
         specifier: ^30.5.2
@@ -2351,8 +2351,8 @@ importers:
         specifier: workspace:^
         version: link:../lexicon
       zod:
-        specifier: ^3.23.8
-        version: 3.24.2
+        specifier: ^4.6.6
+        version: 4.6.6
 
   packages/xrpc-server:
     dependencies:
@@ -10774,14 +10774,11 @@ packages:
   zod@3.23.8:
     resolution: {integrity: sha512-XBx9AXhXktjUqnepgTiE5flcKIYWi/rme0Eaj+5Y0lftuGBq+jyRu/md4WnuxqgP1ubdpNCsYEYPxrzVHD8d6g==}
 
-  zod@3.24.2:
-    resolution: {integrity: sha512-lY7CDW43ECgW9u1TcT3IoXHflywfVqDYze4waEz812jR/bZ8FHDsl7pFQoSZTz5N+2NqRXs8GBwnAwo3ZNxqhQ==}
-
   zod@3.25.76:
     resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
 
-  zod@4.6.5:
-    resolution: {integrity: sha512-v5l/aFXZQeai4awLbOpSoHecE9UiMrnfx75tEXLjNonXVARxQ5mOeipTjROUchszUNCqnE+hqAMujRsRHsut2Q==}
+  zod@4.6.6:
+    resolution: {integrity: sha512-4UmzQUF5fxvfcYHlbjBmejU+w+hbDnWFx4aS8kBx7nPBHcO2SqPbpAG8snbdg+Xse4pRefR98hgjFgIMCI/UhA==}
 
 snapshots:
 
@@ -12241,7 +12238,7 @@ snapshots:
       axios: 1.22.0
       multiformats: 9.9.0
       uint8arrays: 3.0.0
-      zod: 3.25.76
+      zod: 3.23.8
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -12254,7 +12251,7 @@ snapshots:
       axios: 1.22.0
       multiformats: 9.9.0
       uint8arrays: 3.0.0
-      zod: 3.25.76
+      zod: 3.23.8
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -15098,7 +15095,7 @@ snapshots:
       jiti: 2.7.0
       magic-string: 0.30.21
       prettier: 3.9.9
-      zod: 4.6.5
+      zod: 4.6.6
     transitivePeerDependencies:
       - supports-color
 
@@ -15112,7 +15109,7 @@ snapshots:
       '@tanstack/router-utils': 1.162.3
       chokidar: 5.0.0
       unplugin: 3.4.0(rolldown@1.2.11)(vite@8.4.1(@types/node@22.20.4)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1))
-      zod: 4.6.5
+      zod: 4.6.6
     optionalDependencies:
       '@tanstack/react-router': 1.170.39(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       vite: 8.4.1(@types/node@22.20.4)(jiti@2.7.0)(terser@5.44.0)(yaml@2.9.1)
@@ -16359,7 +16356,7 @@ snapshots:
     dependencies:
       devtools-protocol: 0.0.1724436
       mitt: 3.0.1
-      zod: 4.6.5
+      zod: 4.6.6
 
   chromium-edge-launcher@0.3.0:
     dependencies:
@@ -20754,8 +20751,6 @@ snapshots:
 
   zod@3.23.8: {}
 
-  zod@3.24.2: {}
-
   zod@3.25.76: {}
 
-  zod@4.6.5: {}
+  zod@4.6.6: {}
