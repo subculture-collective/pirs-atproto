@@ -2112,7 +2112,10 @@ describe('Subscription', () => {
     ws.on('open', () => {
       // Stop reading, so the server's automatic pongs pile up
       ws.pause()
-      const ping = () => ws.ping(data, (err) => err || ping())
+      const ping = (): void =>
+        ws.ping(data, undefined, (err?: Error) => {
+          if (!err) ping()
+        })
       ping()
     })
     ws.addEventListener('error', reject)
